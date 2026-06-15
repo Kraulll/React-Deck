@@ -1,0 +1,28 @@
+.Deck {
+  background-color: limegreen;
+  height: 100vh;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.Deck-button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.Deck-cards {
+  position: relative;
+  margin-top: 20px;
+}
+
+.Card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: center;
+  width: 150px;
+  transition: transform 0.3s ease;
+}
